@@ -1,1 +1,4 @@
 dfjlksdfkjfds
+
+$ git log --oneline = mostrar los commit
+
